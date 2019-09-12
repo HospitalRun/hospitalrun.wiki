@@ -23,7 +23,7 @@ Adding a single source of truth(SSOT) for all projects in the HospitalRun Ecosys
 **Helpful Plugins:** [crypto-pouch](https://github.com/calvinmetcalf/crypto-pouch) & [pouch-box](https://github.com/jo/pouch-box).
 
 
-### **Server:** [./packages/server]() Template: [./templates/fastify]()
+### **Server:** [./packages/server](https://github.com/HospitalRun/hospitalrun-server/tree/openapi-swagger-%23155) Template: [./templates/fastify](https://github.com/HospitalRun/hospitalrun/tree/openapi-generator-%2315/templates/fastify)
 - If the API receives a database request it should proxy pass to [CouchDB rewrites](https://docs.couchdb.org/en/stable/api/ddoc/rewrites.html) using OpenAPI Extensions for codgen control.  
 **Helpful Projects:** [hl7-db](https://github.com/twilson63/hl7-db) & [fastify-reply-from](https://github.com/fastify/fastify-reply-from)
 
