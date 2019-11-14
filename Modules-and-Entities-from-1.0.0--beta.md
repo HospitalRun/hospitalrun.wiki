@@ -4,7 +4,7 @@ Items owned and stored by the clinic/hospital.
 * list items
 * create item
 * delete item
-* make a requst -> request for moving an item from one location to another. The locations can also be in different hospitals/clincs. The arrival location could be missing: for example medicines given to a patient.
+* make a request -> request for moving an item from one location to another. The locations can also be in different hospitals/clincs. The arrival location could be missing: for example medicines given to a patient.
 * incoming items (goods-received) -> items that have arrvied and inside the same invoice. It is possible to insert to the inventory, line by line, all the items that have arrived.
 ### inventory item object
 * id
