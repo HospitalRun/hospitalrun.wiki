@@ -3,6 +3,7 @@
 * Real-time data flow and syncing
 * Significantly decrease the amount of time healthcare professionals spend managing their facilities and patient records
 * Improve patients management while being hospitalized
+  * food, allergies, nutrition, rooms, drugs, medications
 * Provide the best solution to save, search and retrieve all records
 * Provide pharmacy management with basic warehouse functionalities
 * PACS integration
