@@ -7,6 +7,6 @@
 * Provide pharmacy management with basic warehouse functionalities
 * PACS integration
 * Multi-tenant(multi-hospital) and multi role environment: (_specify roles_)
-* Cloud and on-premise server deployments
+* Cloud and on-premise server deployments: _kubernetes and docker_
 * Multi device support: PCs, Smartphones, Tablets
 * Strong HL7 standards integration: CDA R2 and FHIR
