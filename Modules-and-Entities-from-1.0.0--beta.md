@@ -5,7 +5,7 @@ Items owned and stored by the clinic/hospital.
 * create item
 * delete item
 * make a request -> request for moving an item from one location to another. The locations can also be in different hospitals/clincs. The arrival location could be missing: for example medicines given to a patient.
-* incoming items (goods-received) -> items that have arrvied and inside the same invoice. It is possible to insert to the inventory, line by line, all the items that have arrived.
+* incoming items (goods-received) -> items that have arrived and inside the same invoice. It is possible to insert to the inventory, line by line, all the items that have arrived.
 ### inventory item object
 * id
 * name
@@ -15,7 +15,7 @@ Items owned and stored by the clinic/hospital.
 * quantity
 * unit: unit of measure, for example box.
 * sale price per unit
-* reoder point -> when the stock is below this point, it will be automatically reordered/notified to order
+* reorder point -> when the stock is below this point, it will be automatically reordered/notified to order
 * log of purchase objects: see below
 * location
 * barcode
@@ -23,7 +23,7 @@ Items owned and stored by the clinic/hospital.
 ### purchase object
 * date Received	
 * invoice Number
-* iriginal Quantity
+* original Quantity
 * unit
 * purchase Cost
 * gift in Kind
