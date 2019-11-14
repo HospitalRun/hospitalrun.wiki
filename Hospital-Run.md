@@ -1,3 +1,1 @@
-# Hospital Run
-
-Welcome to the HospitalRun Wiki.
+![HospitalRun](https://github.com/HospitalRun/design/blob/master/logo/logo-on-transparent.png)
