@@ -1,3 +1,10 @@
+## _Notes_
+We need to map interactions with the app to the components that are involved:
+* lists -> tables: paginated, sortable, filterable with actions column (edit, delete, etc.)
+* create -> empty form, built with form-builder if needed, that creates a new resource on the db
+* delete -> button that removes a resource from the db
+* custom actions -> button with custom callback behavior
+
 ## inventory
 Items owned and stored by the clinic/hospital.
 ### interactions on the inventory module
