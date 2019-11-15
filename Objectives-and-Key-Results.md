@@ -11,3 +11,4 @@
 * Cloud and on-premise server deployments: _kubernetes and docker_
 * Multi device support: PCs, Smartphones, Tablets
 * Strong HL7 standards integration: CDA R2 and FHIR
+* Provide easy way to export data in several formats, depending on the object type: CSV, excel, word, pdf, images and so on
